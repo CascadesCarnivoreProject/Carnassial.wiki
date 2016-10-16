@@ -5,9 +5,9 @@ Getting started with Carnassial is quick:
 2. Right click on the .zip file, choose Extract All..., and select the folder where you want Carnassial to be placed.
 3. When extraction completes the folder will open.  Double click Carnassial.exe.
 
-Carnassial checks for updates every day or two and will let you know if a new version's available.  Just repeat these three steps to get the new version.
+Carnassial checks for updates every day or two and will let you know if a new version's available.  Just repeat these three steps to get a new version.
 
-On [Windows Vista or Windows 7](https://msdn.microsoft.com/en-us/library/bb822049.aspx) it's possible you may get an initialization message saying you must first install v4.0.30319 of the .NET framework.  If this happens you can do the one time install of [.NET 4.0 from here](https://www.microsoft.com/en-ca/download/details.aspx?id=17851) or grab a newer version like [.NET 4.6](https://support.microsoft.com/en-us/kb/3045560).
+In unlikely circumstances you may get an initialization message saying you must first install v4.0.30319 of the .NET framework or similar.  If this happens just install [.NET 4.6 from here](https://support.microsoft.com/en-us/kb/3045560).
 
 # Tutorial
 To use Carnassial you need a template database file (.tdb) and some camera files.  [[Visit the tutorial|Tutorial]] to get some examples and learn how to use them.
