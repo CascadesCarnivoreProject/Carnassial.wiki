@@ -1,5 +1,5 @@
 # Initial Setup and Adding Files to an Image Set
-1. Download Carnassial if you haven't already.  (Instructions are on the [home page](..).
+1. Download Carnassial if you haven't already.  (Instructions are on the [home page](../wiki)).
 2. Download the [latest tutorial .zip file](../../Carnassial-Images/releases), right click on it, choose Extract All..., and select the folder where you want Carnassial to be placed.  Carnassial updates rather more often than the tutorial so it's OK if the tutorial version's lower than the Carnassial version.
 3. Start Carnassial by double clicking Carnassial.exe.
 4. Navigate to File -> Load template, images, and videos… in the menu and select USFS NRIS template.tdb from the tutorial.  We use a variation of this template in our work as it's compatible with the reporting requirements associated with our research permits on some of the US National Forests the Cascade Carnivore Project collaborates with.  It's likely also reasonable starting point for other surveys but, if you happen to have similar contractual obligations with the US Forest Service, be sure to talk with your local folks and identify any adjustments they need.
