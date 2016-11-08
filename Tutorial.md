@@ -10,7 +10,7 @@ The fields in the data are either standard fields, meaning they're ones Carnassi
 
 * **File**: the name of the file.  Carnassial populates this standard field automatically.
 * **RelativePath**: the path from the folder with the template (.tdb) to the file.  Carnassial populates this standard field automatically.
-* **DateTime**: the date and time the image or video was taken.  For images Carnassial tries to get this from the EXIF information the camera (hopefully!) embeds and for videos it uses other strategies.  This is a complex topic and [[has a dedicated wiki page|Managing Dates and Times]].
+* **DateTime**: the date and time the image or video was taken.  For images Carnassial tries to get this from the EXIF information the camera (hopefully!) embeds and for videos it uses other strategies.  This is a complex topic with [[its own wiki page|Dates and Times]].
 * **UtcOffset**: a somewhat specialized standard field.  More about this one below.
 * **Station**: a unique identifier for the camera placement the image is collected from.  This field is defined in the template and is heavily used in data analysis as knowing which camera saw what is quite important in our work.  Like all template defined fields Carnassial doesn't have any preferences about how it's structured but we use a convention of <site ID> <camera ID> in our work as we often place multiple cameras in some type of array at a site.  In this case the site ID is DS12 and the camera ID is 3, as shown in the camera name displayed at the lower left of the image.
 * **Identification**: a template defined field indicating what the camera saw.  More about this below.
