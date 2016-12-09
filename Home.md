@@ -10,7 +10,7 @@ Carnassial checks for updates every day or two and will let you know if a new ve
 In unlikely circumstances you may get an initialization message saying you must first install v4.0.30319 of the .NET framework or similar.  If this happens just install [.NET 4.6 from here](https://support.microsoft.com/en-us/kb/3045560).
 
 # Tutorial
-To use Carnassial you need a template database file (.tdb) and some camera files.  [[Visit the tutorial|Tutorial]] to get some examples and learn how to use them.
+To use Carnassial you need a template database file (.tdb) and some camera files.  Start with [[the first part of the tutorial|Tutorial part I]] to get an example template, files, and learn how to use Carnassial.
 
 # About
 Camera stations (also referred to as trail, game, and remote cameras or camera traps) are placed in the field, where they automatically take images (and even videos) at either regular intervals (_e.g._, every 5 minutes, every hour), or when motion is detected (_e.g_, an animal moving in front of the camera). Land managers and researchers use camera traps for many purposes but, primarily to
