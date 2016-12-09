@@ -54,4 +54,4 @@ For the bobcat
 All keyboard shortcuts like the arrow keys for navigating and c for copy are listed in Carnassial's menus.
 
 # Continue in Part II
-[[Move on to part II to add files from another station service|Tutorial-part-II]].
+[[Move on to part II|Tutorial-part-II]] to add files from another station service.
