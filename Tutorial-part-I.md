@@ -1,10 +1,9 @@
 # Initial Setup and Adding Files to an Image Set
 1. Download Carnassial if you haven't already.  (Instructions are on the [home page](../wiki).)
 2. Download the [latest tutorial .zip file](../../Carnassial-Images/releases), right click on it, choose Extract All..., and select the folder where you want Carnassial to be placed.  Carnassial updates rather more often than the tutorial so it's OK if the tutorial version's lower than the Carnassial version.
-3. Start Carnassial by double clicking Carnassial.exe.
-4. Navigate to File -> Load template, images, and videos… in the menu and select USFS NRIS template.tdb from the tutorial .zip file.
-5. Choose yes when prompted to select a folder and choose the DS12 Tutorial Station\20160825FL\Critters folder in the tutorial.
-6. Carnassial's display will switch from the instructions tab to the image set tab, the five files in the Critters directory will be loaded into the image set, and you'll see a night time picture of a mule deer (_Odocoileus hemionus_, screenshot a bit below) taken in the infrared by one of our cameras along with some data to the right of it.
+3. Start Carnassial by double clicking USFS NRIS template.tdb from the tutorial .zip file.
+4. Choose yes when prompted to select a folder and choose the DS12 Tutorial Station\20160825FL\Critters folder in the tutorial.
+5. Carnassial's display will switch from the instructions tab to the image set tab, the five files in the Critters directory will be loaded into the image set, and you'll see a night time picture of a mule deer (_Odocoileus hemionus_, screenshot a bit below) taken in the infrared by one of our cameras along with some data to the right of it.
 
 The fields in the data are either standard fields, meaning they're ones Carnassial uses internally, or ones defined in the template which are specific to a particular project or study.  You can change template fields at will but, for this tutorial, the fields are
 
@@ -27,10 +26,10 @@ The fields in the data are either standard fields, meaning they're ones Carnassi
 After going out to check a camera station, coming back, copying files off the cameras' SD cards, and adding the files to a Carnassial image set, the main thing is to fill in whatever data couldn't be automatically populated from default values or Carnassial filling in standard fields.  In this example this is the station and identification fields along with sometimes the comments field.  Fill these in for the deer:
 
 1. As described above, the station identifier is at the lower left of the image.  Set the station to DS12 3.
-2. Fill in an identification.  There's a number of ways of calling a deer is a deer but we've found it's usually most effective to focus on being consistent and not to try to be too specific or too rigid in classification in order to keep flexibility for dealing with the variety of things which cameras observe.  For example, mice and voles often don't cover enough pixels to be identified with any specificity.  So we log them with identification = small rodent and move on.  In this case we suggest just entering mule deer.
+2. Fill in an identification.  There's a number of ways of calling a deer is a deer but we've found it's usually most effective to focus on being consistent and not to try to be too specific or too rigid in classification in order to keep flexibility for dealing with the variety of things which cameras observe.  For example, mice and voles often don't cover enough pixels to be identified with any specificity.  So we log them with identification = small rodent and move on.  In this case we suggest just entering mule deer; if you type m in the identification field Carnassial will autocomplete the rest.
 3. One of the many things we use the comments field for is tracking sex in species where that can be determined from camera images.  Type in buck.
 
-This should look like the screenshot below.  If the UtcOffset field shows a different value that's expected and explained later in this tutorial; don't worry about it for now.
+This should look like the screenshot below.  If the UTC offset portion of the date and time shows a different value that's expected and explained in part III of this tutorial; don't worry about it for now.
 
 ![DS12 20160825FL first analyzed](https://github.com/CascadesCarnivoreProject/Carnassial-Images/blob/develop/Wiki/Tutorial/DS12%2020160825FL%20first%20analyzed.png)
 
@@ -38,20 +37,20 @@ All tasks in Carnassial can be performed with the mouse but using the keyboard i
 
 1. Use the right arrow key to move to the next file (left arrow moves to the previous file).  If you were typing data enter or escape needs to be pressed first.
 2. Use tab to move to the station field.  Type D and Carnassial will autocomplete it as DS12 3.
-3. Hit tab again to move to the identification field.  Type m and Carnassial will autocomplete it as mule deer.
+3. Hit tab again to move to the identification field.  Type m and Carnassial will again autocomplete it as mule deer.
 4. Use the right arrow again to move to the next file, which is an image of a snowshoe hare (_Lepus americanus_).
 
 For the hare
 
 1. Tab and enter DS12 2's station ID.  This is the second camera in the DS12 array and observes the same tree as DS12 3.  Instead of retyping the field you can use the arrow keys or end and backspace to change the autocomplete of DS12 2 to 3.
 2. Enter hare as the identification and right arrow to go to the second picture of the hare.
-3. Since this is the hare again, press c to copy the data entered for the previous file.  Hovering the mouse over the Copy previous value button highlights the fields which are copied.
+3. Since this is the hare again, press ctrl+p to paste the data entered for the previous file into this one.  Hovering the mouse over any of the Analysis buttons or the Paste previous button highlights the fields which are copied.
 
 For the bobcat
 
 1. Enter the station ID and identification.
 
-All keyboard shortcuts like the arrow keys for navigating and c for copy are listed in Carnassial's menus.
+All keyboard shortcuts like the arrow keys for navigating and ctrl+p for pasting previous values are listed in Carnassial's menus.
 
 # Continue in Part II
-[[Move on to part II|Tutorial-part-II]] to add files from another station service.
+[[Move on to part II|Tutorial-part-II]] to add files from another station service and learn about some more analysis features.
