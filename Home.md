@@ -4,7 +4,7 @@
 1. Go to the [releases page](https://github.com/CascadesCarnivoreProject/Carnassial/releases) and download the .msi file for the most recent release.
 2. Run the .msi file (double click it if you chose download in your browser) to install Carnassial.
 
-Carnassial checks for updates every day or two and will let you know if a new version's available.  Just repeat these three steps to get a new version.
+Carnassial checks for updates every day or two and will let you know if a new version's available.  Just repeat these two steps to install the new version.
 
 In unlikely circumstances you may get an initialization message saying you must first install v4.0.30319 of the .NET framework or similar.  If this happens just install [.NET 4.6 from here](https://support.microsoft.com/en-us/kb/3045560).
 
