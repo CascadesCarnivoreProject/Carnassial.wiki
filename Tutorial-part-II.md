@@ -10,7 +10,12 @@
 ![DS12 20161002FL chipmunk combined](https://github.com/CascadesCarnivoreProject/Carnassial-Images/blob/develop/Wiki/Tutorial/DS12%2020161002FL%20chipmunk%20combined.jpg)
 8. Having located the critter, the next thing is to make sure it really is a chipmunk and not the similar appearing golden-mantled ground squirrel (_Spermophilus lateralis_) which occurs in this area.  The simplest differentiator is chipmunk (_Tamias_) stripes continue onto the head where the squirrel's stop on the neck.  One option for a closer look is to use + and -, the mouse wheel, or the usual finger gestures to zoom in and out on the image.  Ctrl+0 goes back to the full size view.  Another is to hit m to turn on the magnifier, optionally use u and d to zoom the magnifier in and out, and hit m again to turn it off.  (All of these commands can be accessed from the View menu.)
 ![DS12 20161002FL chipmunk magnifier](https://github.com/CascadesCarnivoreProject/Carnassial-Images/blob/develop/Wiki/Tutorial/DS12%2020161002FL%20chipmunk%20magnifier.jpg)
-9. Enter the station and identification for all three of the chipmunk images.
+9. Enter the station and identification for the first of the three chipmunk images.
+10. Press ctrl+1 to copy the data for the first chipmunk image into analysis 1.  Note the Analysis 1 button becomes enabled.
+11. Move to the second chipmunk image and press 1 to paste the data from analysis 1.
+12. Move to the third chipmunk image and press 1 again to paste the data from analysis 1.
+
+Carnassial supports nine analyses, set with ctrl+1 through ctrl+9 and accessed with 1 through 9.  Data can also be copied and pasted between files (ctrl+c, ctrl+v) and any paste can be undone and redone (ctrl+z, ctrl+y) before moving to a different file.
 
 # Applying a Camera Clock Correction
 No clock runs exactly on time, particularly ones in lower cost cameras.  If one is lucky or has higher quality cameras error on the clock may be negligible.  But it's still common to touch up the time on the camera by a few minutes during servicing.  With poorer luck or longer service intervals clocks often get so far off as to impair diel analysis.  Carnassial offers correction for such errors.  To apply it
@@ -26,7 +31,7 @@ No clock runs exactly on time, particularly ones in lower cost cameras.  If one 
 
 # Entering Data in Excel (or Another Spreadsheet)
 1. Choose Select -> All files from the menu (alt+s, a).
-2. Navigate to one of the two coyote images (these will be number 10 and 11).
+2. Navigate to one of the two coyote images.  These will be number 10 and 11; you can press ctrl+g to go to one of them directly.  (This is just for illustrative purposes and isn't necessary for exporting, editing, and importing data.)
 3. Choose File -> Export data for this image set as a .csv file and preview in Excel... (alt+f, e).
 4. Excel will launch (or whatever other spreadsheet program you have installed and associated with the .csv extension).
 5. Fill in the station and identification for the two coyote images.  (As noted above, your UTC offsets may differ.)
@@ -45,4 +50,5 @@ In most cases there will be files from cameras which don’t need to be analyzed
 # So Now What?
 1. Quit Carnassial (File -> Exit, alt+f, x).
 2. Go forth and do cool things!
-3. [[Check out part III|Tutorial-part-III]] of the tutorial for a few more tips.
+
+You can also [[Check out part III|Tutorial-part-III]] of the tutorial for a few more tips.
