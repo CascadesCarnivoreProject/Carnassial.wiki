@@ -1,9 +1,8 @@
 # Download and Install
 <img align="right" alt="Sierra Nevada red fox (Vulpes vulpes necator)" src="https://github.com/CascadesCarnivoreProject/Carnassial-Images/blob/develop/Wiki/Home/VUVU-20160824-158-web.jpg">Getting started with Carnassial is quick:
 
-1. Go to the [releases page](https://github.com/CascadesCarnivoreProject/Carnassial/releases) and download the .zip file for the most recent release.
-2. Right click on the .zip file, choose Extract All..., and select the folder where you want Carnassial to be placed.
-3. When extraction completes the folder will open.  Double click Carnassial.exe.
+1. Go to the [releases page](https://github.com/CascadesCarnivoreProject/Carnassial/releases) and download the .msi file for the most recent release.
+2. Run the .msi file (double click it if you chose download in your browser) to install Carnassial.
 
 Carnassial checks for updates every day or two and will let you know if a new version's available.  Just repeat these three steps to get a new version.
 
