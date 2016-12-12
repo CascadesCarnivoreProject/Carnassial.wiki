@@ -48,7 +48,7 @@ For the hare
 
 For the bobcat
 
-1. Enter the station ID and identification.
+1. Enter the station ID and identification.  Pressing the up arrow will change the station autocompletion from DS12 2 to DS12 3.  The down arrow can be used to move the other direction within autocompletions.
 
 All keyboard shortcuts like the arrow keys for navigating and ctrl+p for pasting previous values are listed in Carnassial's menus.
 
