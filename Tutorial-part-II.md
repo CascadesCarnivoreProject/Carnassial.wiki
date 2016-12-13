@@ -30,20 +30,12 @@ No clock runs exactly on time, particularly ones in lower cost cameras.  If one 
 # Entering Data in Excel (or Another Spreadsheet)
 1. Choose Select -> All files from the menu (alt+s, a).
 2. Navigate to one of the two coyote images.  These will be number 10 and 11; you can press ctrl+g to go to one of them directly.  (This is just for illustrative purposes and isn't necessary for exporting, editing, and importing data.)
-3. Choose File -> Export data for this image set as a .csv file and preview in Excel... (alt+f, e).
-4. Excel will launch (or whatever other spreadsheet program you have installed and associated with the .csv extension).
+3. Choose File -> Export selected data -> to an .xlsx file and open... (alt+f, p, p).
+4. Excel will launch (or whatever other spreadsheet program you have installed and associated with the .xlsx extension).
 5. Fill in the station and identification for the two coyote images.  (As noted above, your UTC offsets may differ.)
 ![DS12 20161002FL coyote Excel](https://github.com/CascadesCarnivoreProject/Carnassial-Images/blob/develop/Wiki/Tutorial/DS12%2020161002FL%20coyote%20Excel.png)
 6. Save the file and exit Excel.
-7. Choose File -> Import data from a .csv file....  A dialog will explain how the import process works.  Hit alt+o for Okay and you'll see the data fields for the coyote image update.
-
-# Deleting Files
-In most cases there will be files from cameras which don’t need to be analyzed or retained.  A common cause is wind triggers from moving shadows of vegetation.
-
-1. Add some files to the image set to delete.  Choose File -> Add images and videos to image set... and select the DS12 Tutorial Station\20161002FL\DS12 2\101EK113 folder.  Five files of lodgepoles (_Pinus contorta var latifolia_) blowing in the wind will be added.
-2. Navigate to these files and, after you’re satisfied there’s nothing of interest in them, go back to the first and hit delete to check the file’s Delete? box.  Carnassial will automatically move to the next image.  Repeat this until all five are marked for deletion.
-3. Choose Edit -> Delete all files in the current selection marked for deletion and their data….  Review the confirmation dialog, tick the confirm box (alt+c, space), and hit Okay (alt+o).
-4. The files will be removed from the image set and moved on disk as described in the dialog.
+7. Choose File -> Import data... (alt+f, m).  A dialog will explain how the import process works.  Hit alt+o for Okay and then select the .xlsx you just edited.  The import will run and you'll see the data fields for the coyote image update.
 
 # So Now What?
 1. Quit Carnassial (File -> Exit, alt+f, x).
