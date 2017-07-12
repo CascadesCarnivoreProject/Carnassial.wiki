@@ -35,7 +35,7 @@ For the hare
 
 For the bobcat
 
-1. Enter the station ID and identification.  Now that Carnassial knows about both cameras, pressing the down arrow will change the station autocompletion from DS12 2 to DS12 3.  The down arrow can be used to move the other direction within autocompletions.
+1. Enter the station ID and identification.  Now that Carnassial knows about both cameras, pressing the up arrow will change the station autocompletion from DS12 2 to DS12 3.  The down arrow can be used to move the other direction within autocompletions.
 
 All the keyboard shortcuts mentioned are listed in Carnassial's menus.
 
