@@ -9,12 +9,12 @@ Also, the sidebar lists all of the other wiki pages.  For a top down description
 ### Propagate Values
 After adding images from a camera service typically the first thing to do is to log which camera they came from.  The quickest way is to bulk edit them.
 
-1. Add the new files as described in part I or [[part II|Tutorial-part-II]].
+1. Add the new files as described in [[part I|Tutorial-part-I]] or [[part II|Tutorial-part-II]].
 2. If the image set has other files in it either deselect them with a custom selection (something like station = <nothing>) or get them out of the way by ensuring files are sorted by ID (uncheck Options -> Order files by date/time) and moving the first of the added files.
 3. Right click on the station field and choose Copy forward to end... or Copy to all... as appropriate.  If only files from the station are selected Copy to all... is fine.  Otherwise moving to the first file added and choosing Copy forward to end... is the thing to do to avoid relabeling files from other cameras.
-![propagate values](https://github.com/CascadesCarnivoreProject/Carnassial-Images/blob/develop/Wiki/Tutorial/WM01%propagate%20rabbit%20values.png)
+![propagate values](https://github.com/CascadesCarnivoreProject/Carnassial-Images/blob/develop/Wiki/Tutorial/propagate%20values.png)
 
-These approaches suffice for many other bulk edits one might need to make.  More sophisticated edits beyond Carnassial's [[date and time manipulation|Dates and Times]], image classification, metadata integration, and deletion abilities can be made using the spreadsheet export and import process described in [[part II|Tutorial-part-II]].
+More sophisticated edits beyond Carnassial's [[date and time manipulation|Dates and Times]], image classification, metadata integration, and deletion abilities can be made using the spreadsheet export and import process described in [[part II|Tutorial-part-II]].
 
 ### Moving Files
 Frequently it's convenient to analyze files using the folder structure on or copied from a camera's SD card and then separate out files of particular interest.  For example, if you just picked up 6700 wind triggers and 11 cool images of the target species for your study you might want to upload just those 11 to a cloud drive to share.  It's tedious, time consuming, and error prone to navigate the seven directories from the camera, select each of those 11 files, and drag them around.  If you pick out those 11 files with a custom selection, choose File -> Move selected files..., and move them to a new folder then all you need to do is a select all in the folder and a single drag.  Plus their location gets updated in the Carnassial database.
@@ -30,18 +30,22 @@ In most cases there will be files from cameras which don’t need to be analyzed
 4. The files will be removed from the image set and moved on disk as described in the dialog.
 
 ### Change the Time Zone
-By default, when an image set is created Carnassial assumes the cameras are set to the same time zone as the computer where Carnassial is running.  For most studies the cameras and computers are physically close enough to each other this is the case and it's also often the case that if the computers follow daylight savings time the cameras do as well, either because their firmware supports it or because they're serviced frequently enough the error between daylight savings changes and their clocks being updated is insignificant.  For geographically large studies or, more commonly, studies cameras using lack daylight savings support, this default can be changed.  In particular, when monitoring diel activity it's often convenient to set cameras to standard time as sunrise, sunset, and twilight calculators typically output standard time.  Standard time can also be convenient as it avoids the need to change clocks back and forth or apply corrections in Carnassial (Edit -> Adjust for daylight savings time...) to adjust data.
+By default, when a template database (.tdb) is created Carnassial assumes the cameras are set to the same time zone as the computer where Carnassial is running.  File databases (.ddb) then inherit their time zone from the template.  For most studies the cameras and computers are physically close enough to each other this behavior is a good default.
+
+In areas where daylight savings time is used Carnassial will pick up the daylight savings from the computer it runs on.  This works well if the cameras used also change their clocks for daylight savings time, either because their firmware supports it or because they're serviced frequently enough the error between daylight savings changes and their clocks being updated is insignificant.  For studies cameras using which lack daylight savings support (such as Bushnells), the default time zone can be changed by selecting Options -> Advanced image set options... in either Carnassial or the Template Editor.
+
+In particular, when monitoring diel activity it's often convenient to set cameras to standard time as sunrise, sunset, and twilight calculators typically output standard time.  Standard time can also be convenient as it avoids the need to change clocks back and forth or apply corrections in Carnassial (Edit -> Adjust for daylight savings time...) to adjust data.
 
 As an example,
 
-1. Choose Options -> Advanced -> Image Set Options...
-2. Change the time zone to one which does not have daylight savings, such as (UTC-08:00) Co-ordinated Universal Time-08 or another zone appropriate for your location.
+1. Choose Options -> Advanced image set options...
+2. Change the time zone to one which does not have daylight savings, such as (UTC-08:00) Co-ordinated Universal Time-08 or a zone more appropriate for your location.
 3. Press alt+o for Okay.
 
-The date/time of all new files added to the image set will now use this timezone and the associated UTC ([Coordinated Universal Time](https://en.wikipedia.org/wiki/Universal_Time)) offset will be displayed in the UtcOffset field.  If you make a mistake or need to change files' time zones Edit -> Set time zone... fixes things up.
+The date/time of all new files added to the image set will now use this time zone.  If configured in the template, the associated UTC ([Coordinated Universal Time](https://en.wikipedia.org/wiki/Universal_Time)) offset will be displayed in the DateTime field.  If you make a mistake or need to change files' time zones use Edit -> Set time zone...
 
 ### Rename the Data File
-The data you've entered is stored in a data file with a .ddb extension.  By default the data file has a name similar to the template (.tdb) file.  This works well enough when only one .tdb and .ddb are in use but can complicate tracking when multiple data files are in use.  To change the data file's name
+The data you've entered is stored in a data file with a .ddb extension.  By default the data file has a name similar to the template (.tdb) file.  This works well when only one .tdb and .ddb are in use but can complicate tracking when multiple data files are in use.  To change the data file's name
 
 1. Choose File -> Rename the data file...
 2. Enter a new name and click the Okay button with alt+o.
