@@ -6,8 +6,6 @@
 
 Carnassial checks for updates every day or two and will let you know if a new version's available.  Just repeat these two steps to install the new version.
 
-In unlikely circumstances you may get an initialization message saying you must first install v4.0.30319 of the .NET framework or similar.  If this happens just install [.NET 4.6 from here](https://support.microsoft.com/en-us/kb/3045560).
-
 # Tutorial
 To use Carnassial you need a template database file (.tdb) and some camera files.  Start with [[the first part of the tutorial|Tutorial part I]] to get an example template, files, and learn how to use Carnassial.
 
