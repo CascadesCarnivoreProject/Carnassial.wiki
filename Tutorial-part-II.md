@@ -27,8 +27,8 @@ Having located the critter, the next thing is to make sure it really is a chipmu
 1. Press the down arrow again to return to the middle image if you haven't already.  Pressing + and -, using the mouse wheel, or the usual finger gestures zooms in and out on the image to get a better look at the chipmunk.  Ctrl+0 goes back to the full size view.
 2. Another option is to press m to turn on the magnifier, optionally use u and d to zoom the magnifier in and out, and press m again to turn it off.  (All of these commands can be accessed from the View menu.)
 ![DS12 20161002FL chipmunk magnifier](https://github.com/CascadesCarnivoreProject/Carnassial-Images/blob/develop/Wiki/Tutorial/DS12%2020161002FL%20chipmunk%20magnifier.png)
-3. Enter the station and identification for the chipmunk images and press ctrl+2 to load it into analysis 2.
-4. Apply analysis 2 to the other two chipmunk images.
+3. Enter the station and identification for the chipmunk images and load it into an analysis by pressing the control key and a number (from 1-9).
+4. Apply this analysis to the other two chipmunk images.
 
 # Entering Data in Excel (or Another Spreadsheet Program)
 1. Navigate to one of the coyote images, number 10 or 11.  This is just for illustrative purposes and isn't necessary for exporting, editing, and importing data.
@@ -45,7 +45,7 @@ No clock runs exactly on time, particularly ones in lower cost cameras.  If temp
 1. Press ctrl+g again and enter 8 to back to the first image of cougars from DS12 2.  This is purely a convenience step for setting the initial DateTime values for a custom selection.
 2. Choose Select -> Custom... (alt+s, c) in the menu and press alt+d, space and then alt+s, space to turn on the first DateTime and the Station part of the custom selection.  Tab over to the station value and enter DS12 2 to select only the images from that camera.  The dialog will display "7 files match your query" at the lower right.  Press alt+o to apply the selection.
 ![DS12 20161002FL custom selection](https://github.com/CascadesCarnivoreProject/Carnassial-Images/blob/develop/Wiki/Tutorial/DS12%2020161002FL%20custom%20selection.png)
-3. Choose Edit -> Correct for camera clock drift... (alt+e, t).  The clock correction dialog will appear.  Set the camera last correct and the clock drift measured to around 10AM on the morning of the service dates---25-Aug-2016 and 02-Oct-2016, respectively---and, since the camera measured 32 minutes slow, set the clock drift to 00:32:00 as shown below.  Note that the earliest and latest times adjust as the service dates and clock drift are changed.  Press enter to preview the changes.
+3. Choose Edit -> Multiple files -> Correct for camera clock drift... (alt+e, t).  The clock correction dialog will appear.  Set the camera last correct and the clock drift measured to around 10AM on the morning of the service dates---25-Aug-2016 and 02-Oct-2016, respectively---and, since the camera measured 32 minutes slow, set the clock drift to 00:32:00 as shown below.  Note that the earliest and latest times adjust as the service dates and clock drift are changed.  Press enter to preview the changes.
 ![DS12 2 20161002FL clock correction](https://github.com/CascadesCarnivoreProject/Carnassial-Images/blob/develop/Wiki/Tutorial/DS12%202%2020161002FL%20clock%20correction.png)
 5. Review the date/time changes and press alt+a to apply them.
 
